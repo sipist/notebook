@@ -6,7 +6,7 @@ LABEL maintainer="Flavio Martins <flavio.f.martins@tecnico.ulisboa.pt>"
 ARG NB_BUILD=0
 ARG LIBPQ_PIN='19.*'
 ARG REDIS_SERVER_PIN='8.*'
-ARG NODEJS_PIN='24.*'
+ARG NODEJS_PIN='26.*'
 ARG OPENJDK_PIN='25.*'
 
 # Fix: https://github.com/hadolint/hadolint/wiki/DL4006
